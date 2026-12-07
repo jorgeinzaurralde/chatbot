@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "titulo": "Guía de solicitud de vacaciones",
+        "modulo": "Ausencias",
+        "perfil": "Colaborador",
+        "version": "1.0",
+        "contenido": "Para solicitar vacaciones, ingresar al módulo de Ausencias, seleccionar las fechas deseadas y enviar la solicitud al supervisor para su aprobación."
+    },
+    {
+        "id": 2,
+        "titulo": "Guía de actualización de datos personales",
+        "modulo": "HCM",
+        "perfil": "Colaborador",
+        "version": "1.0",
+        "contenido": "Para actualizar los datos personales, ingresar al perfil del colaborador, seleccionar Información personal, modificar los datos y guardar los cambios."
+    },
+    {
+        "id": 3,
+        "titulo": "Guía de evaluación de desempeño",
+        "modulo": "Talento",
+        "perfil": "Líder",
+        "version": "1.0",
+        "contenido": "El líder debe ingresar al módulo de Talento, seleccionar al colaborador, completar la evaluación de desempeño y enviar el formulario."
+    }
+]
