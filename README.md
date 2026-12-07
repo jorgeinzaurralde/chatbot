@@ -150,7 +150,7 @@ Abrir la dirección indicada por Vite, normalmente `http://localhost:5173` o `ht
 ## Seguridad y limitaciones
 
 - La clave de Gemini se almacena en el backend y no debe subirse a Git.
-- Las guías son ficticias; no se utilizan datos confidenciales de Megalabs.
+- Las guías son ficticias.
 - El chatbot no se conecta directamente a Workday ni ejecuta trámites.
 - Se envían todas las guías como contexto; no se implementa un sistema RAG completo con recuperación selectiva.
 - El historial se mantiene en memoria en React y no se envía a Gemini.
