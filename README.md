@@ -2,7 +2,7 @@
 
 ## Descripción
 
-Workday Assistant es una prueba de concepto de un chatbot basado en inteligencia artificial, desarrollado en el contexto del Reto Megalabs.
+Workday Assistant es una prueba de concepto de un chatbot basado en inteligencia artificial, desarrollado en el contexto del Reto UCU.
 
 Su objetivo es responder consultas en lenguaje natural sobre procedimientos de Workday, utilizando una base de conocimiento compuesta por guías ficticias. El asistente genera respuestas en español, cita las fuentes utilizadas e indica cuando no dispone de información suficiente.
 
